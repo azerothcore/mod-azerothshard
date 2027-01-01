@@ -16,6 +16,7 @@
 #include "MapMgr.h"
 #include "ReputationMgr.h"
 #include "AZTH.h"
+#include "DatabaseEnv.h"
 
 class ReputationMgr;
 

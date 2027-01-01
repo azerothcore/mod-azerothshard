@@ -1,4 +1,5 @@
 #include "AzthPlayer.h"
+#include "DatabaseEnv.h"
 #include "Define.h"
 #include "ObjectAccessor.h"
 #include "World.h"

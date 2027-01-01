@@ -1,5 +1,6 @@
 #include "AzthInstanceMgr.h"
 #include "Log.h"
+#include "DatabaseEnv.h"
 #include <boost/stacktrace.hpp>
 
 AzthInstanceMgr::AzthInstanceMgr(InstanceSave* is)

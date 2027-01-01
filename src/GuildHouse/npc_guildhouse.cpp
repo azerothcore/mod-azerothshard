@@ -43,6 +43,7 @@
 #include "AZTH.h"
 #include "ScriptedGossip.h"
 #include "ScriptedCreature.h"
+#include "DatabaseEnv.h"
 
 //[AZTH]
 #include "AzthUtils.h"

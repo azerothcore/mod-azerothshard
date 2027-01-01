@@ -7,6 +7,7 @@
 #include "Group.h"
 #include "AzthUtils.h"
 #include "AZTH.h"
+#include "DatabaseEnv.h"
 
 enum achievementStatsType
 {
