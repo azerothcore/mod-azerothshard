@@ -5,6 +5,7 @@
 #include "Pet.h"
 #include "Opcodes.h"
 #include "AZTH.h"
+#include "DatabaseEnv.h"
 
 uint32 AzthPlayer::GetTimeWalkingLevel() const
 {

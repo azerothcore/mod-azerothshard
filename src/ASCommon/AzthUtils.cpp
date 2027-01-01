@@ -9,6 +9,7 @@
 #include "BattlefieldWG.h"
 #include "InstanceScript.h"
 #include "AZTH.h"
+#include "DatabaseEnv.h"
 #include <ctime>
 
 class InstanceScript;

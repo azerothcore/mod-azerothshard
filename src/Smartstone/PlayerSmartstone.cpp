@@ -3,6 +3,7 @@
 #include "Opcodes.h"
 #include "AzthSharedDefines.h"
 #include "AZTH.h"
+#include "DatabaseEnv.h"
 
 std::vector<SmartStonePlayerCommand>& AzthPlayer::getSmartStoneCommands()
 {

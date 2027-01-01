@@ -3,6 +3,7 @@
 #include "Language.h"
 #include "CustomRates.h"
 #include "Player.h"
+#include "DatabaseEnv.h"
 
  // [TODO] fix and re-enable
 float CustomRates::GetRateFromDB(const Player *player) {

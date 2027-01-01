@@ -12,6 +12,7 @@
 
 #include "Teleport.h"
 #include "Player.h"
+#include "DatabaseEnv.h"
 
 #define TELE    nsNpcTel::CatDest
 #define PAGE    nsNpcTel::Page

@@ -34,6 +34,8 @@
 #include "Guild.h"
 #include "ObjectAccessor.h"
 #include "MapMgr.h"
+#include "DatabaseEnv.h"
+#include "QueryResult.h"
 
 GuildHouseObject GHobj;
 

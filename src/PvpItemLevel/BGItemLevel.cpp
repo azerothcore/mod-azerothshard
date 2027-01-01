@@ -12,6 +12,7 @@
 #include "Chat.h"
 #include "AzthLanguage.h"
 #include "AzthLanguageStrings.h"
+#include "DatabaseEnv.h"
 
 uint32 defaultMaxItemLevel;
 

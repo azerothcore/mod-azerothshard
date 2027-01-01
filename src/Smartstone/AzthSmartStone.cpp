@@ -18,6 +18,7 @@
 #include "Group.h"
 #include "AZTH.h"
 #include "Apps.h"
+#include "DatabaseEnv.h"
 
 enum SmartStoneCommands
 {

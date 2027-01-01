@@ -6,6 +6,7 @@
 #include "AzthPlayer.h"
 #include "MapMgr.h"
 #include "AZTH.h"
+#include "DatabaseEnv.h"
 
 class PvPMode : public GlobalScript
 {

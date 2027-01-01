@@ -13,6 +13,8 @@
 #include "ObjectMgr.h"
 #include "AZTH.h"
 #include "Solo3v3.h"
+#include "ConditionMgr.h"
+#include "DatabaseEnv.h"
 
 HearthstoneMode* HearthstoneMode::instance()
 {
